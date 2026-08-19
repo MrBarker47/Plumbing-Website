@@ -1,1 +1,1 @@
-A static website, for a client and there plumbing business. 
+A static website, for a client and their plumbing business. 
